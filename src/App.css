@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s ease;
+}
+
+:root {
+  --bg: #f4f6f8;
+  --card: #ffffff;
+  --text: #333;
+  --primary: #4f46e5;
+}
+
+.dark {
+  --bg: #111827;
+  --card: #1f2937;
+  --text: #f3f4f6;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+button {
+  cursor: pointer;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.filter-btn {
+  margin-right: 10px;
+  padding: 5px 10px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  border-radius: 6px;
+}
+
+.theme-toggle {
+  background: none;
+  border: none;
+  font-size: 18px;
+}
